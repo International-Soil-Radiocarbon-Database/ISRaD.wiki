@@ -34,7 +34,8 @@ library(devtools)
 install_github("International-Soil-Radiocarbon-Database/ISRaD")
 library(ISRaD)
 ```
-Troubleshooting: some additional packages are required in order to use ISRaD tools, and will need to be installed if they are not already. The most common missing packages are `tidyr`, `diplyr`, `openxlsx`, and `magrittr`. Use the `install.packages()` R function to install them. Remember, you may need to load the packages with the `library()` command.
+The `ISRaD_data` object will be added to the R environment and 
+Troubleshooting: some additional packages are used within ISRaD tools, and can currently lead to errors if the packages are not already installed. The most common missing packages are `tidyr`, `diplyr`, `openxlsx`, `rcrossref`, and `magrittr`. Use the `install.packages()` R function. Remember, you may need to load the packages with the `library()` command.
 
 ### Scenario 3: add new data existing data within R
 
