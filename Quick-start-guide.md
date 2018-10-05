@@ -32,6 +32,7 @@ In this case, you still do not need to clone the repository using git. Instead, 
 install.packages("devtools")
 library(devtools)
 install_github("International-Soil-Radiocarbon-Database/ISRaD")
+library(ISRaD)
 ```
 Troubleshooting: some additional packages are required in order to use ISRaD tools, and will need to be installed if they are not already. The most common missing packages are `tidyr`, `diplyr`, `openxlsx`, and `magrittr`. Use the `install.packages()` R function to install them. Remember, you may need to load the packages with the `library()` command.
 
