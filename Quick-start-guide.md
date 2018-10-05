@@ -26,9 +26,10 @@ In this case, you don't need to clone the entire github repository. You can simp
 
 ### Scenario 2: use existing data within R
 
-In this case, you still do not need to clone the repository using git. Instead, you can pull the R objects directly from github within R ising the following:
+In this case, you still do not need to clone the repository using git. Instead, you can pull the R objects directly from github within R using the following:
 
 ```
+install.packages("devtools")
 library(devtools)
 install_github("International-Soil-Radiocarbon-Database/ISRaD")
 ```
