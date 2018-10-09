@@ -38,8 +38,7 @@ library(devtools)
 install_github("International-Soil-Radiocarbon-Database/ISRaD")
 library(ISRaD)
 ```
-The `ISRaD_data` object will be added to the R environment and 
-Troubleshooting: some additional packages are used within ISRaD tools, and can currently lead to errors if the packages are not already installed. The most common missing packages are `tidyr`, `diplyr`, `openxlsx`, `rcrossref`, `RCurl`, and `magrittr`. Use the `install.packages()` R function. Remember, you may need to load the packages with the `library()` command.
+The `ISRaD_data` object will be added to the R environment. 
 
 ### Scenario 3: add new data to existing data, outside of R
 
@@ -50,3 +49,7 @@ git clone git@github.com:International-Soil-Radiocarbon-Database/ISRaD.git
 The directory `ISRaD/ISRaD_Data/` contains the Excel templates for all of the existing ISRaD data. You will add Excel templates for your data to this directory. You will need to run the QAQC tool on all of your Excel templates. You can do this using either the [online QAQC tool](https://international-soil-radiocarbon-database.ocpu.io/ISRaD/www/), or the `QAQC.R` script in `ISRaD/R/`. Once your templates have been added, you will run the `compile.R` script in `ISRaD/R/`. The collated Excel spreadsheet and the flattened CSV file will be saved to the directory `ISRaD/ISRaD_Data/database/`.
 
 ### Scenario 4: add new data to existing data, within of R
+
+## Troubleshooting: 
+
+Some additional packages are used within ISRaD tools, and can currently lead to errors if the packages are not already installed. The most common missing packages are `tidyr`, `diplyr`, `openxlsx`, `rcrossref`, `RCurl`, and `magrittr`. Use the `install.packages()` R function. Remember, you may need to load the packages with the `library()` command.
