@@ -43,4 +43,10 @@ Troubleshooting: some additional packages are used within ISRaD tools, and can c
 
 ### Scenario 3: add new data to existing data, outside of R
 
+In this case, you will need to clone the entire repository from github using
+```
+git clone git@github.com:International-Soil-Radiocarbon-Database/ISRaD.git 
+```
+The directory `ISRaD/ISRaD_Data/` contains the Excel templates for all of the existing ISRaD data. You will add Excel templates for your data to this directory. You will need to run the QAQC tool on all of your Excel templates. You can do this using either the [online QAQC tool](https://international-soil-radiocarbon-database.ocpu.io/ISRaD/www/), or the `QAQC.R` script in `ISRaD/R/`. Once your templates have been added, you will run the `compile.R` script in `ISRaD/R/`. The collated Excel spreadsheet and the flattened CSV file will be saved to the directory `ISRaD/ISRaD_Data/database/`.
+
 ### Scenario 4: add new data to existing data, within of R
