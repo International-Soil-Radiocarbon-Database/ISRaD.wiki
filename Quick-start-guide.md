@@ -8,7 +8,7 @@ In order to use ISRaD, it is important to understand what the database consists 
 
 ISRaD begins with a collection of data extracted from a large number of published studies and unpublished contributions. Extracted data are standardized to a common template and stored as a Microsoft Excel spreadsheet (.xlsx), with one spreadsheet file per publication/contribution.
 
-ISRaD also consists of software--written in the R programming language--that checks Excel spreadsheets for consistency, collates them into the full database as an object in the R language, and outputs the R object into a single large Excel spreadsheet or comma-separated values (.csv) file.
+ISRaD also consists of compilation software--written in the R programming language--that checks Excel spreadsheets for consistency, collates them into the full database as an object in the R language, and outputs the R object into a single large Excel spreadsheet or comma-separated values (.csv) file.
 
 Thus, each versioned release of ISRaD comprises the individual data template files, the collated data file(s), and the software that created the latter from the former. These elements are hosted in a repository on [github.com](https://github.com/International-Soil-Radiocarbon-Database/ISRaD).
 
@@ -16,11 +16,11 @@ Thus, each versioned release of ISRaD comprises the individual data template fil
 
 Depending on your goals, there are multuple ways of obtaining and working with software and data from ISRaD. However, there are two questions that can determine your needs:
 
-* Will I use only the existing data in ISRaD, or do I want to add additional data?
+#### Will I use only the existing data in ISRaD, or do I want to add additional data?
 
 If you simply want to use the data that is already part of ISRaD, you will not need to run the ISRaD compilation software. Instead, you may simply access the data that has already been compiled, and is now hosted on the github repository (Scenarios 1 and 2 below). If you have additional data that is not already part of ISRaD, and you would like to combine it with the existing ISRaD database, then you will need to run the compilation software yourself using (Scenarios 3 and 4 below).
 
-* Do I want to work with the data in R, or in some other language or program?
+#### Do I want to work with the data in R, or in some other language or program?
 
 If you prefer to work with the data in a programming environment other than R, you can chose either the Excel spreadsheet or the CSV file as the medium for transferring your data (Scenarios 1 and 3 below). If R is your programming language of choice, then you can interact directly with the R object that is built by the compilation software (Scenarios 2 and 4 below).
 
