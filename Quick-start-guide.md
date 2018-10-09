@@ -18,15 +18,19 @@ Depending on your goals, there are multuple ways of obtaining and working with s
 
 * Will I use only the existing data in ISRaD, or do I want to add additional data?
 
+If you simply want to use the data that is already part of ISRaD, you will not need to run the ISRaD compilation software. Instead, you may simply access the data that has already been compiled, and is now hosted on the github repository (Scenarios 1 and 2 below). If you have additional data that is not already part of ISRaD, and you would like to combine it with the existing ISRaD database, then you will need to run the compilation software yourself using (Scenarios 3 and 4 below).
+
 * Do I want to work with the data in R, or in some other language or program?
 
-### Scenario 1: use existing data outside of R
+If you prefer to work with the data in a programming environment other than R, you can chose either the Excel spreadsheet or the CSV file as the medium for transferring your data (Scenarios 1 and 3 below). If R is your programming language of choice, then you can interact directly with the R object that is built by the compilation software (Scenarios 2 and 4 below).
 
-In this case, you don't need to clone the entire github repository. You can simply download the compiled Excel spreadsheet or comma-separated file from the github repository web interface in ISRaD/ISRaD_Data/database/. You can open these files in the program of your choice. Note that the comma-separated file has been flattened across the ISRaD data hierarchy, so the file size can be quite large, compared to the Excel spreadsheet that lists different levels of the hierarchy separately.
+### Scenario 1: use only existing data, outside of R
 
-### Scenario 2: use existing data within R
+In this case, you only need the compiled Excel spreadsheet `ISRaD_list.xlsx` or the comma-separated file `ISRaD_flat.csv` from the github repository in the `ISRaD/ISRaD_Data/database/` directory.  You can either clone the entire github repository, which contains both files, or you can simply download just those files from the github web interface. Note that the comma-separated file has been flattened across the ISRaD data hierarchy, so the file size can be quite large, compared to the Excel spreadsheet that lists different levels of the hierarchy separately.
 
-In this case, you still do not need to clone the repository using git. Instead, you can pull the R objects directly from github within R using the following:
+### Scenario 2: use only existing data within R
+
+In this case, you do not need to clone the repository using git, or download anything from the web interface. Instead, you can pull the R objects directly from github within R using the following:
 
 ```
 install.packages("devtools")
@@ -37,6 +41,6 @@ library(ISRaD)
 The `ISRaD_data` object will be added to the R environment and 
 Troubleshooting: some additional packages are used within ISRaD tools, and can currently lead to errors if the packages are not already installed. The most common missing packages are `tidyr`, `diplyr`, `openxlsx`, `rcrossref`, `RCurl`, and `magrittr`. Use the `install.packages()` R function. Remember, you may need to load the packages with the `library()` command.
 
-### Scenario 3: add new data existing data within R
+### Scenario 3: add new data to existing data, outside of R
 
-### Scenario 4: add new data outside of R
+### Scenario 4: add new data to existing data, within of R
